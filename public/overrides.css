@@ -1,0 +1,2 @@
+select,textarea{border:0;border-radius:5px;padding:15px 18px;font-size:14px;font-weight:800}
+textarea{width:min(600px,90vw);margin:12px 0}
